@@ -9,6 +9,7 @@
 <meta name="color-scheme" content="only light">
 <link rel="icon" href="assets/icon.png?v=20261123">
 <script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=20261123">
 <style>
   /* Light only: the strip's screenshots are drawn on this paper. */
@@ -39,6 +40,9 @@
   @keyframes write { from { clip-path: inset(0 calc(100% - var(--l)) 0 0); } }
   html.js .mark:not(.play) img, html.js .mark:not(.play) .lens, html.js .mark:not(.play) .tile { opacity: 0; }
   @media (prefers-reduced-motion: reduce) { .mark * { animation: none !important; } }
+  /* The italic serif of the screenshot headlines, for one word. Newsreader, SIL Open Font License. */
+  @font-face { font-family: "Newsreader"; src: url("assets/fonts/newsreader-italic.woff2") format("woff2"); font-style: italic; font-weight: 500; font-display: swap; }
+  h1 i { font-family: "Newsreader", ui-serif, "New York", Georgia, serif; font-style: italic; font-weight: 500; font-size: 1.12em; line-height: 0; letter-spacing: -.02em; }
   h1 { font-size: clamp(40px, 8vw, 64px); line-height: 1.05; letter-spacing: -.03em; margin: 0 auto; max-width: 13em; font-weight: 700; text-wrap: balance; }
   p { color: var(--muted); font-size: 19px; margin: 14px 0 0; }
   .cta { display: inline-block; margin-top: 32px; padding: 15px 28px; border-radius: 999px; background: var(--cta); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 17px; }
@@ -210,7 +214,7 @@
       <img class="letter" style="--l:55.0%" src="assets/mark/letter-6.png" alt="">
       <img class="grain" src="assets/mark/grain.png" alt="">
     </div>
-    <h1>A new way to capture your moments.</h1>
+    <h1>A new way to capture your <i>moments</i>.</h1>
     <p>Snip two or three seconds of every moment worth keeping.</p>
     <!-- Apple's official badge: Apple allows it on App Store links alone. -->
     <a class="store-badge" href="https://apps.apple.com/app/id6788578899"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
